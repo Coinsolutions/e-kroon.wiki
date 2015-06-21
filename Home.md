@@ -14,7 +14,7 @@ So the energy you spend to connect with world, can be your wallets base value.<p
 
 Most of the E-Currency mining is based on making crypto-calculations of air. Calculation that dont change a thing.<p>
 
-##E-kroon is build to be hosted in low-resource enviroment.<p>
+##E-kroon is build to be hosted in low-resource enviroment. Webservers and Browsers<p>
 
 ###You can chose from 3 roles in E-kroon network :<p>
 
