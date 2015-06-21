@@ -4,7 +4,11 @@ Here you can understand, what E-Kroon is and how it works.<p>
 
 Our old money was based on Gold, as they say. E-Kroon is something that is based on human energy. Didnt understant? Let me explain.<p>
 
-As long we need money to exhange energy, we need internet. Why not then base value of the currency on internet and miner, base energy. To be connected to the internet, you need exchange energy. For your mobile/Computer and cellural/internet connection. So the energy you spend to connect with world, can be your wallets base value.<p>
+As long we need money to exhange energy, we need internet.<p>
+Why not then base value of the currency on internet and miner, base energy.<p>
+To be connected to the internet, you need exchange energy
+for your mobile/Computer and cellural/internet connection.<p>
+So the energy you spend to connect with world, can be your wallets base value.<p>
 
 ##E-kroon will not make any cryptographic calculations, before we learn to use that power.<p>
 
