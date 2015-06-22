@@ -16,6 +16,10 @@ Most of the E-Currency mining is based on making crypto-calculations of air. Cal
 
 ##E-kroon is build to be hosted in low-resource enviroment. Webservers and Browsers<p>
 
+E-Kroon network miners generate timepower and blocks require timepower to be rewarded by base.<p>
+
+Miners are websurfers, basicly if you visit facebook you give timepower to facebook and they can start to exchange energy in Rewardbase.<p>
+
 ###You can chose from 3 roles in E-kroon network :<p>
 
 1. Rewardbase - You can start a bank, that holds money blocks in time and makes transactions. The more bank makes transactions the more its timepower is valued aka E-kroon.<p>
