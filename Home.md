@@ -26,5 +26,9 @@ Miners are websurfers, basicly if you visit facebook you give timepower to faceb
 2. Rock - You can start rock's with your own prefix, for web-users to mine against.<p>
 3. User/Miner - You can hold a wallet in diffent Rewardbases and mine for diffrent rewardbases.<p>
 
+### E-Network UML's : <p>
+http://s27.postimg.org/99rqsu2vn/E_kroon_Network.jpg<p>
+http://s15.postimg.org/7z826ck23/E_Kroon_Struckt.jpg<p>
+http://s29.postimg.org/lxm5pnx0n/E_Network.png<p>
 
 
